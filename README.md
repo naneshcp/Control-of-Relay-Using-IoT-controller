@@ -1,4 +1,4 @@
-# Control-of-Relay-Using-IoT-controller
+<img width="1703" height="1093" alt="Screenshot 2026-12-08 143035" src="https://github.com/user-attachments/assets/66cc08ea-ba59-40ab-8aa7-ae0c8556bca6" /># Control-of-Relay-Using-IoT-controller
 
 ##  AIM:
 To control the Relay using Arduino controller
@@ -38,10 +38,30 @@ When there is no voltage applied to the coil, COM (common) is connected to NC (n
 In this Arduino  Relay Control Circuit we have used Arduino to control the relay via a BC547 transistor. We have connected transistor base to Arduino pin A0 through a 1k resistor. An AC bulb is used for demonstration.Working is simple, we need to make the RELAY Pin (PIN A0) high to make the Relay module ON and make the RELAY pin low to turn off the Relay Module. The AC light will also turn on and off according to Relay.
 
 ## PROGRAM:
+```
+void setup() {
+  pinMode(7,OUTPUT);
+}
+
+void loop() {
+  digitalWrite(7,HIGH);
+  delay(3000);
+  digitalWrite(7,LOW);
+  delay(1000);
+} 
+```
+
 
 ## CIRCUIT DIAGRAM:
+<img width="1021" height="832" alt="Screenshot 2026-12-08 143948" src="https://github.com/user-attachments/assets/9c85df8c-9d82-4a99-8572-0f2657417f8a" />
 
 ## OUTPUT:
+ON
+<img width="1003" height="490" alt="Screenshot 2026-12-08 143536" src="https://github.com/user-attachments/assets/28dc5d67-8379-42a6-a4f8-665827f94353" />
+
+OFF
+<img width="1703" height="1093" alt="Screenshot 2026-12-08 143035" src="https://github.com/user-attachments/assets/5e211070-3c97-4128-b67d-730893c98422" />
+
 
 ## RESULT:
 
