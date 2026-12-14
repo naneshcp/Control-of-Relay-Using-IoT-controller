@@ -1,4 +1,6 @@
-<img width="1703" height="1093" alt="Screenshot 2026-12-08 143035" src="https://github.com/user-attachments/assets/66cc08ea-ba59-40ab-8aa7-ae0c8556bca6" /># Control-of-Relay-Using-IoT-controller
+# Control-of-Relay-Using-IoT-controller
+## NAME : Naneshvaran C
+## REG.No: 212224110038
 
 ##  AIM:
 To control the Relay using Arduino controller
